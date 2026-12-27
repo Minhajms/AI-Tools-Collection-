@@ -63,6 +63,7 @@ Welcome to the **AI Tools Collection** repository! This project curates a compre
 | AI agent platform for enterprise tasks | DeepAgent | [deepagent.abacus.ai](https://deepagent.abacus.ai/) | Agents |
 | marketting and desining |https://www.lovart.ai/agenta |and vedio |
 |sone say it is for beting gpt |https://chat.z.ai/|llm
+| Two-photo Hotel Lobby-style duo clips; 1–15-second 480p/720p MP4, paid | LobbyClip | [lobbyclip.com](https://www.lobbyclip.com/) | Videos |
 ## Contributing
 We welcome contributions to keep this list up-to-date and comprehensive! To add or update a tool:
 1. Fork this repository.
