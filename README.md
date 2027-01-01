@@ -12,6 +12,7 @@ Welcome to the **AI Tools Collection** repository! This project curates a compre
 | Description | Tool | Link | Topic |
 |-------------|------|------|-------|
 | AI-powered platform for building web applications | v0 | [v0.dev](https://v0.dev/) | Dev |
+| Create a survey from a brief and share an approved form by QR code | FormPine | [formpine.com](https://formpine.com/skills) | Productivity |
 | Versatile productivity and note-taking tool combining wiki, database, and project management | Notion | [notion.so](https://www.notion.so/) | Productivity |
 | Create interactive, in-browser demos of machine learning models | Hugging Face | [huggingface.co](https://huggingface.co/) | Models |
 | Platform for building and testing AI models with Google’s Gemini | Google AI Studio | [aistudio.google.com](https://aistudio.google.com/) | Models |
