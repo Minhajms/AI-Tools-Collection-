@@ -41,6 +41,7 @@ Welcome to the **AI Tools Collection** repository! This project curates a compre
 | AI-powered video and image generation | DeepAI | [deepai.org](https://deepai.org/) | Videos |
 | AI image generation and editing | Freepik Pikaso | [freepik.com/pikaso](https://www.freepik.com/pikaso/explore) | Images |
 | AI video and image creation platform | Kling AI | [app.klingai.com](https://app.klingai.com/global/) | Videos, Images |
+| Generate a still and animate it with camera directions | GenPlenty | [genplenty.com](https://genplenty.com/) | Videos, Images |
 | Large language model for chat and content creation | Yuewen | [yuewen.cn/chats](https://yuewen.cn/chats/new) | LLM |
 | AI video generation platform | Yuewen Videos | [yuewen.cn/videos](https://yuewen.cn/videos?utm_source=yuewen_nav&utm_medium=nav_link) | Videos |
 | Video editing and creation suite | Wondershare Filmora | [wondershare.com](https://www.wondershare.com/) | Videos |
